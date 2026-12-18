@@ -21,9 +21,7 @@ Background:
 ### Pinocchio
 - https://scg.unibe.ch/assets/archive/projects/Flue11a.pdf [Implementing Pimnocchio]
 - https://scg.unibe.ch/archive/masters/Brun11a.pdf [Optimizing Pinocchio]
-- https://www.researchgate.net/publication/221321367_PINOCCHIO_Bringing_reflection_to_life_with_first-class_interpreters
 - https://scg.unibe.ch/archive/papers/Verw10aPinocchio.pdf [Pinocchio: bringing reflection to life with first-class interpreters]
-- https://www.semanticscholar.org/paper/Bridging-the-Gap-between-Machine-and-Language-using-Verwaest/050be295398bef02e2cbce500aa807fc387fad93
 - https://scg.unibe.ch/archive/phd/verwaest-phd.pdf [Toon Verwaest PhD]
 
 
