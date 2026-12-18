@@ -7,7 +7,7 @@ Nota Bene: _very_ pre-Alpha [Broken, but package now loads with: "Feature requir
 Background:
 
 ### Bee/Egg/Powerlang
-- http://esug.org/data/ESUG2014/IWST/Papers/iwst2014_Design%20and%20implementation%20of%20Bee%20Smalltalk%20Runtime.pdf [Bee Runtime]
+- https://archive.esug.org/ESUG2014/IWST/Papers/iwst2014_Design%20and%20implementation%20of%20Bee%20Smalltalk%20Runtime.pdf [Bee Runtime]
 - http://stefan-marr.de/downloads/dls17-pimas-et-al-garbage-collection-and-efficiency-in-dynamic-metacircular-runtimes.pdf [Bee GC]
 - https://www.slideshare.net/esug/bee-smalltalk-runtime-anchors-aweigh
 - https://2017.splashcon.org/details/meta-2017/3/Metaphysics-Towards-a-Robust-Framework-for-Remotely-Working-with-Potentially-Broken- [Bee Remote Debug]
