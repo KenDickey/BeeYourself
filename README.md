@@ -5,6 +5,8 @@ Experiments in porting Powerlang/Bee-DMR bootstrap to Cuis
 Nota Bene: _very_ pre-Alpha [Broken, but package now loads with: "Feature require: 'Powerlang'"]
 
 Background:
+
+### Bee/Egg/Powerlang
 - http://esug.org/data/ESUG2014/IWST/Papers/iwst2014_Design%20and%20implementation%20of%20Bee%20Smalltalk%20Runtime.pdf [Bee Runtime]
 - http://stefan-marr.de/downloads/dls17-pimas-et-al-garbage-collection-and-efficiency-in-dynamic-metacircular-runtimes.pdf [Bee GC]
 - https://www.slideshare.net/esug/bee-smalltalk-runtime-anchors-aweigh
@@ -15,6 +17,15 @@ Background:
 - http://www.smalltalksystems.com/publications/avmarch.pdf [A Smalltalk Virtual Machine Architectural Model]
 - https://github.com/powerlang/bee-dmr [Source Code Repo (Tonel Format; see note below)]
 - https://melkyades.github.io/assets/images/Thesis.pdf [Thesis: Objects All the Way Down]
+
+### Pinocchio
+- https://scg.unibe.ch/assets/archive/projects/Flue11a.pdf [Implementing Pimnocchio]
+- https://scg.unibe.ch/archive/masters/Brun11a.pdf [Optimizing Pinocchio]
+- https://www.researchgate.net/publication/221321367_PINOCCHIO_Bringing_reflection_to_life_with_first-class_interpreters
+- https://scg.unibe.ch/archive/papers/Verw10aPinocchio.pdf [Pinocchio: bringing reflection to life with first-class interpreters]
+- https://www.semanticscholar.org/paper/Bridging-the-Gap-between-Machine-and-Language-using-Verwaest/050be295398bef02e2cbce500aa807fc387fad93
+- https://scg.unibe.ch/archive/phd/verwaest-phd.pdf [Toon Verwaest PhD]
+
 
 ![Bee Yourself](BeeGraphic.png)
 
