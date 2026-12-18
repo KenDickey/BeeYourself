@@ -19,7 +19,7 @@ Background:
 - https://melkyades.github.io/assets/images/Thesis.pdf [Thesis: Objects All the Way Down]
 
 ### Pinocchio
-- https://scg.unibe.ch/assets/archive/projects/Flue11a.pdf [Implementing Pimnocchio]
+- https://scg.unibe.ch/assets/archive/projects/Flue11a.pdf [Implementing Pinocchio]
 - https://scg.unibe.ch/archive/masters/Brun11a.pdf [Optimizing Pinocchio]
 - https://scg.unibe.ch/archive/papers/Verw10aPinocchio.pdf [Pinocchio: bringing reflection to life with first-class interpreters]
 - https://scg.unibe.ch/archive/phd/verwaest-phd.pdf [Toon Verwaest PhD]
